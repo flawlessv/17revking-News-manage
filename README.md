@@ -1,3 +1,5 @@
+
+
 ## 新闻管理系统
 ### 项目简介
 ##### 项目描述：
@@ -5,5 +7,5 @@
 #### 项目技术：
 React+React Router6+Redux+Antd+Axios+json-server
 #### 项目启动
-在src目录下：`npm start`
+在项目根目录下：`npm start`
 在db目录下：json-server .\db.json --watch --port 5000
